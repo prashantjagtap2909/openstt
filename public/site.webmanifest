@@ -1,0 +1,10 @@
+{
+  "name": "OpenSTT",
+  "short_name": "OpenSTT",
+  "description": "Free, open-source speech-to-text studio that runs entirely in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171717",
+  "theme_color": "#4f46e5",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

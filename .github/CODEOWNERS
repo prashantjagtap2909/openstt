@@ -1,0 +1,8 @@
+# Code owners - everyone listed here is asked to review pull requests
+# touching the paths they own. Uncomment and adjust to your GitHub
+# username(s) / team(s) after creating the repository, e.g.:
+#
+# * @prashantjagtap2909
+# src/lib/tts/ @prashantjagtap2909
+#
+# Until then there are no assigned owners and any maintainer may merge.

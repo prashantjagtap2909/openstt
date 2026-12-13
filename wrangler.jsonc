@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "open-stt",
+  "compatibility_date": "2025-01-01",
+  "workers_dev": true,
+  // Static-assets-only deployment: `npm run build` writes the site to
+  // out/, and Cloudflare serves it from Workers. No Worker script or
+  // bindings are required. Headers (incl. COOP/COEP for the Whisper
+  // WASM runtime) are declared in public/_headers -> out/_headers.
+  "assets": {
+    "directory": "./out"
+  }
+}

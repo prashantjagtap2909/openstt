@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: OpenSTT
+message: >-
+  If you use OpenSTT, please cite it as below.
+authors:
+  - name: OpenSTT contributors
+    given-names: OpenSTT contributors
+version: 1.0.0
+date-released: 2026-12-13
+url: https://github.com/prashantjagtap2909/openstt
+repository-code: https://github.com/prashantjagtap2909/openstt
+license: MIT
+abstract: >-
+  A free, open-source, frontend-only speech-to-text studio that runs
+  entirely in the browser. Local Whisper Tiny/Base transcription with
+  voice-activity chunking, microphone recording, a synced transcript
+  editor, speaker labels, subtitle exports, and a local transcripts
+  library. No account, no server, no uploads, unlimited minutes.
+keywords:
+  - speech to text
+  - stt
+  - whisper
+  - transcription
+  - open source
+  - subtitles
+  - transformers.js
