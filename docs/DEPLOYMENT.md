@@ -35,7 +35,10 @@ path-agnostic when `NEXT_PUBLIC_BASE_PATH` is unset.
 
 ## GitHub Pages (fallback)
 
-This repository publishes at
+Live site (Cloudflare Workers):
+https://openstt.prashantjagtap06532.workers.dev/
+
+As a fallback, this repository also publishes at
 https://prashantjagtap2909.github.io/openstt/ via the included
 `.github/workflows/deploy-pages.yml` workflow (enable it once in
 Settings -> Pages -> Source: GitHub Actions). The workflow sets

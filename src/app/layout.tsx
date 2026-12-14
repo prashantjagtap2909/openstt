@@ -3,7 +3,7 @@ import "./globals.css";
 import { Providers } from "@/providers";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://prashantjagtap2909.github.io/openstt/"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://openstt.prashantjagtap06532.workers.dev/"),
   title: { default: "OpenSTT - Free Open-Source Speech to Text", template: "%s · OpenSTT" },
   description:
     "OpenSTT is a free, open-source speech-to-text studio that runs entirely in your browser. Transcribe audio and recordings locally with Whisper - no account, no server, no uploads, unlimited minutes.",

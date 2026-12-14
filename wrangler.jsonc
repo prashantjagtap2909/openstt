@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "open-stt",
+  "name": "openstt",
   "compatibility_date": "2025-01-01",
   "workers_dev": true,
   // Static-assets-only deployment: `npm run build` writes the site to
