@@ -13,6 +13,12 @@ npx wrangler login
 npm run cf:deploy    # next build && wrangler deploy
 ```
 
+> **Node 22 required for Wrangler deploys.** Current Wrangler needs
+> Node `>=22.19.0`. The repo `.nvmrc` pins `22` so Cloudflare/GitHub
+> build environments select it automatically. Locally, run
+> `nvm use` (or install Node 22) before `cf:deploy`; plain
+> `npm run build` still works on Node 20.
+
 `wrangler.jsonc` serves `out/` as Workers Static Assets
 (`assets.directory = "./out"`), so the free Workers plan is plenty.
 `public/_headers` is copied into `out/_headers` and sends
